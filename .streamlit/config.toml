@@ -1,0 +1,9 @@
+[theme]
+primaryColor = "#2d6a4f"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f0f7f4"
+textColor = "#111111"
+font = "sans serif"
+
+[client]
+showErrorDetails = true
